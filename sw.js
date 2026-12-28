@@ -11,19 +11,19 @@
  * at every opening of the page: it fetches the files into a copy of their own, and the old copy goes once all are there.
  */
 const FILES = {
-  "assets/index-2seJHL18.js": "sha384-yrvAdjEdoJoQfsZWVodh7zyJEBBQ3iiv1iKFbYvoLTC60Br49RSJ3/3JdbOwN2pP",
-  "assets/index-CSa7scV9.css": "sha384-d3iwCNGLAwXR8gg8XSsByHd1LNkzEnGVRN32JvkNOBS/Ouvnz6E/M3rBDo/dHZ9y",
+  "assets/index-Dl0B9F2n.css": "sha384-b5ggaNLj8pmE+xO02dfQmndZIODIlTPLZpbHz/lNL+fXWWQFPw+95Si/Yb49Gnqz",
+  "assets/index-DrUcuonp.js": "sha384-YIFM+YwmpnsmTDfP0p/cUS0kvVTlhOZNTLF2JdDpAj2A7GKCxIjdlSAOcuuumP1l",
   "icons/apple-touch-icon.png": "sha384-jZdUQ/ExPSQORxiqcddznq2x/mmKrBioB40IBx8OatkVsASoINU073JySUoQTAqk",
   "icons/icon-192.png": "sha384-2fxCohehPy0kAk5wx+eo6zwlCKHi/F7kOLaND0y/kycrCqrqkcjuTLfjIECQ0W6I",
   "icons/icon-512.png": "sha384-NF6dKQRpWfhDs+3Db2T44/6MQUww9rGe7fB9x1YlyrW2Rx6cwvtmWucaZT25LEw4",
   "icons/icon-maskable-512.png": "sha384-VERLyIfRYGkNHCn8MO12/fax/M46xau2R0lQEwfDO7RQhPjY1d9jK4IpLzkfnss2",
   "icons/icon.svg": "sha384-LIej3RrJJnuKt6Q4Hw372uX9Uc7cuVVPIJRaiwdfEgLWdWomyalUKQz6jF0nmvAN",
-  "./": "sha384-kTMy1J8WusgmWo5WpxXV6eo1m7tgfQNZiZeh0opS8Pp9FXVESjh3WzIwR8eBu54C",
+  "./": "sha384-Co/0SR+S3NAepTUGZCgSht3YkSWj+U2BJihjD68CQvIiOkJoGQCTcg6WHCVOxp1v",
   "manifest.webmanifest": "sha384-ExqQ6ikgpfIS4Ya9N7XfFX9ecQRaJ7cb7itqCfPWzAiVahtYv5+8wMLYXS0CrPJZ",
   "td_web.json": "sha384-iDcZqe/LuVr4aJ6oLQrVIMChP55IQy/zhGhzsyUuzGR4RESQOZBRQtNy2KKG4MFb",
   "td_web.tox": "sha384-3rhOkw6nN9nOu8B5zCs46GWX9W+Vtgj85DcC6zXqrXuwa1qFcr642MNssxuhqp4c"
 } // {"./": "sha384-…", "assets/index-….js": "sha384-…", …}, by their address from sw.js
-const BUILD = "2531dd5c8ce6"
+const BUILD = "36589b9393db"
 
 const WAIT_MS = 3000
 
