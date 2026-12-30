@@ -11,19 +11,21 @@
  * at every opening of the page: it fetches the files into a copy of their own, and the old copy goes once all are there.
  */
 const FILES = {
-  "assets/index-Dl0B9F2n.css": "sha384-b5ggaNLj8pmE+xO02dfQmndZIODIlTPLZpbHz/lNL+fXWWQFPw+95Si/Yb49Gnqz",
-  "assets/index-DrUcuonp.js": "sha384-YIFM+YwmpnsmTDfP0p/cUS0kvVTlhOZNTLF2JdDpAj2A7GKCxIjdlSAOcuuumP1l",
+  "assets/DatText-BqBtUcdv.css": "sha384-z+yXfY7CKCYiF4oiSL8r/I4dRVbtr+EfzKeHpgxzhakhxMQpzea21Q2B306/T+Xv",
+  "assets/DatText-DvCyNRlb.js": "sha384-QOfjXbop9SwOINiJYWasWxTFR7sT2wnE1qHtoP/heOU8+VPJEdPlwn6TFLphG9Jh",
+  "assets/index-1nSJi9A2.js": "sha384-O5GcZmCGtQ7WwvYk4WV9CShxH+QTnYz4ARHY4akaLeOofqCZvEko1k4uk875k/EB",
+  "assets/index-BmktBgEZ.css": "sha384-CGV4N3kVA5aC6r/B4etcVHwOaO/rEHIIELxPaiUhCSc0Wxh7fAtocq/UM60P5trG",
   "icons/apple-touch-icon.png": "sha384-jZdUQ/ExPSQORxiqcddznq2x/mmKrBioB40IBx8OatkVsASoINU073JySUoQTAqk",
   "icons/icon-192.png": "sha384-2fxCohehPy0kAk5wx+eo6zwlCKHi/F7kOLaND0y/kycrCqrqkcjuTLfjIECQ0W6I",
   "icons/icon-512.png": "sha384-NF6dKQRpWfhDs+3Db2T44/6MQUww9rGe7fB9x1YlyrW2Rx6cwvtmWucaZT25LEw4",
   "icons/icon-maskable-512.png": "sha384-VERLyIfRYGkNHCn8MO12/fax/M46xau2R0lQEwfDO7RQhPjY1d9jK4IpLzkfnss2",
   "icons/icon.svg": "sha384-LIej3RrJJnuKt6Q4Hw372uX9Uc7cuVVPIJRaiwdfEgLWdWomyalUKQz6jF0nmvAN",
-  "./": "sha384-Co/0SR+S3NAepTUGZCgSht3YkSWj+U2BJihjD68CQvIiOkJoGQCTcg6WHCVOxp1v",
+  "./": "sha384-Bm7hilQARZpQLo+bTCNrXXbHJRmEbTo0hGkWaxNhCbYwoRmD7OWWv0Vv5GH2BeaH",
   "manifest.webmanifest": "sha384-ExqQ6ikgpfIS4Ya9N7XfFX9ecQRaJ7cb7itqCfPWzAiVahtYv5+8wMLYXS0CrPJZ",
-  "td_web.json": "sha384-iDcZqe/LuVr4aJ6oLQrVIMChP55IQy/zhGhzsyUuzGR4RESQOZBRQtNy2KKG4MFb",
-  "td_web.tox": "sha384-3rhOkw6nN9nOu8B5zCs46GWX9W+Vtgj85DcC6zXqrXuwa1qFcr642MNssxuhqp4c"
+  "td_web.json": "sha384-uzh27MNrPFyfmXU6o4rb6ETj/R/OxaOeB/Ik6S0slkqP6X3/AZ2DFyGNnITeEjvG",
+  "td_web.tox": "sha384-V/ngZ+LKEySDq/ih1fV7HloaXF0hUHa4Uc5R3KlBTgFcsxNwEGLXv2Z02IQFjbT1"
 } // {"./": "sha384-…", "assets/index-….js": "sha384-…", …}, by their address from sw.js
-const BUILD = "36589b9393db"
+const BUILD = "c736be0acd31"
 
 const WAIT_MS = 3000
 
@@ -35,7 +37,9 @@ const COPY = MINE + BUILD
 const files = new Set(Object.keys(FILES).map(address))
 
 self.addEventListener('install', (event) => {
-  void self.skipWaiting() // no page needs the old copy: the page is one script, it loads nothing of its build later
+  // no page needs the old copy: the one thing a page loads later is the editor of a text DAT, a moment after the first
+  // text it shows (useDatTextEditor), and it says so when that did not come
+  void self.skipWaiting()
   // all or nothing, and by their hashes: just after a release the site's cache may still hand out a file of the
   // build before. The install fails then, and the browser tries again at the next opening
   event.waitUntil(caches.open(COPY).then((copy) => copy.addAll(
