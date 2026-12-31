@@ -12,20 +12,20 @@
  */
 const FILES = {
   "assets/DatText-BqBtUcdv.css": "sha384-z+yXfY7CKCYiF4oiSL8r/I4dRVbtr+EfzKeHpgxzhakhxMQpzea21Q2B306/T+Xv",
-  "assets/DatText-FLgjS5gy.js": "sha384-Prl6qELmNihUjkYb7OkDYPRi1EjQ6EW1lZHtaWt4QqPonjlYPOs3seK5btQOCz3s",
-  "assets/index-BX8vUITn.js": "sha384-mGy3xiET9+A0VZnphGTw8R/DrcNlojSJzWp+hAcL96Othy4fg1EhmF/ppuuCiJQK",
+  "assets/DatText-DvuZPgLd.js": "sha384-+pOVxtrQYl1zUTcVb1nHTwnTKwqV5As/JnFHcr9tvhHVI+ZB7XSNEL4511Io+f0d",
+  "assets/index-D_XJOMX4.js": "sha384-f016WH4/ci/NP0QfTr/AP3kzqSdErq3W3zB197JA3YDHqvOBKfDdqYGOH7aEdiqT",
   "assets/index-Db-KDasR.css": "sha384-yM6FHNXyTGiErcS+saeShN0u1uUKezC6jDv1f2urxZFlqIhHHyL2R5/Pjl+8d0+c",
   "icons/apple-touch-icon.png": "sha384-jZdUQ/ExPSQORxiqcddznq2x/mmKrBioB40IBx8OatkVsASoINU073JySUoQTAqk",
   "icons/icon-192.png": "sha384-2fxCohehPy0kAk5wx+eo6zwlCKHi/F7kOLaND0y/kycrCqrqkcjuTLfjIECQ0W6I",
   "icons/icon-512.png": "sha384-NF6dKQRpWfhDs+3Db2T44/6MQUww9rGe7fB9x1YlyrW2Rx6cwvtmWucaZT25LEw4",
   "icons/icon-maskable-512.png": "sha384-VERLyIfRYGkNHCn8MO12/fax/M46xau2R0lQEwfDO7RQhPjY1d9jK4IpLzkfnss2",
   "icons/icon.svg": "sha384-LIej3RrJJnuKt6Q4Hw372uX9Uc7cuVVPIJRaiwdfEgLWdWomyalUKQz6jF0nmvAN",
-  "./": "sha384-qIRu8Co3lIqaYoH3DsbCl5TZV/UsWsHfZTCc1KRGKYRxzQUguQSzk1fjrsfvm84s",
+  "./": "sha384-AsgU93T3F00qoj6TfCo04i1CvYZVyCtMoZW405uvhoRhErtbah3YSTtc+k1LHGgA",
   "manifest.webmanifest": "sha384-ExqQ6ikgpfIS4Ya9N7XfFX9ecQRaJ7cb7itqCfPWzAiVahtYv5+8wMLYXS0CrPJZ",
-  "td_web.json": "sha384-IgYmyNUw8uEu2slvMlKQKuIAmEbgPeQZTmN5p4lHnGydSYmKIKHEnLfwH9hxi0Dj",
-  "td_web.tox": "sha384-60l3rVULDxMPZwgEgrNQ//0/QiEmzfPKjXtL5imVU6relkM3VJLftv7xExZxFLfo"
+  "td_web.json": "sha384-SpDF2XpwOHMm05bgjzqlHLAUjxiLjtyn5NhO8BaFAgummH/5AF3eScC8vd3WoaqE",
+  "td_web.tox": "sha384-8Yx7feJrAd6HMv9h5ddAuUsJ+8ueNKb9CCTi80eLtxVFeDj33bgRCHRN/DzWA1JA"
 } // {"./": "sha384-…", "assets/index-….js": "sha384-…", …}, by their address from sw.js
-const BUILD = "e925ae28536e"
+const BUILD = "04205edc21fb"
 
 const WAIT_MS = 3000
 
