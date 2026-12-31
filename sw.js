@@ -12,20 +12,20 @@
  */
 const FILES = {
   "assets/DatText-BqBtUcdv.css": "sha384-z+yXfY7CKCYiF4oiSL8r/I4dRVbtr+EfzKeHpgxzhakhxMQpzea21Q2B306/T+Xv",
-  "assets/DatText-DvuZPgLd.js": "sha384-+pOVxtrQYl1zUTcVb1nHTwnTKwqV5As/JnFHcr9tvhHVI+ZB7XSNEL4511Io+f0d",
-  "assets/index-D_XJOMX4.js": "sha384-f016WH4/ci/NP0QfTr/AP3kzqSdErq3W3zB197JA3YDHqvOBKfDdqYGOH7aEdiqT",
-  "assets/index-Db-KDasR.css": "sha384-yM6FHNXyTGiErcS+saeShN0u1uUKezC6jDv1f2urxZFlqIhHHyL2R5/Pjl+8d0+c",
+  "assets/DatText-DRfvRObt.js": "sha384-IFofLuQUSRulGrnTglzHuUe2Sgjardg6QJdW74PWYbdefr6YZcwLYKOJ4VsdFp6J",
+  "assets/index-BO_wKFE1.css": "sha384-iCWwPlJi+6A56OG5SPVLp1bAL8d01v99cweZ/iHPqs8dST0NLss1X3vbYsoO1weZ",
+  "assets/index-COlyLKK0.js": "sha384-886j9EfnO9q/UTxPMBRfMSMg1/m6EfSHpZFaQ2JlbKag2KtyPppo/2dR5Yc7e/3v",
   "icons/apple-touch-icon.png": "sha384-jZdUQ/ExPSQORxiqcddznq2x/mmKrBioB40IBx8OatkVsASoINU073JySUoQTAqk",
   "icons/icon-192.png": "sha384-2fxCohehPy0kAk5wx+eo6zwlCKHi/F7kOLaND0y/kycrCqrqkcjuTLfjIECQ0W6I",
   "icons/icon-512.png": "sha384-NF6dKQRpWfhDs+3Db2T44/6MQUww9rGe7fB9x1YlyrW2Rx6cwvtmWucaZT25LEw4",
   "icons/icon-maskable-512.png": "sha384-VERLyIfRYGkNHCn8MO12/fax/M46xau2R0lQEwfDO7RQhPjY1d9jK4IpLzkfnss2",
   "icons/icon.svg": "sha384-LIej3RrJJnuKt6Q4Hw372uX9Uc7cuVVPIJRaiwdfEgLWdWomyalUKQz6jF0nmvAN",
-  "./": "sha384-AsgU93T3F00qoj6TfCo04i1CvYZVyCtMoZW405uvhoRhErtbah3YSTtc+k1LHGgA",
+  "./": "sha384-y51awULGn1PGenvKqExuDeHmGv2hP3wKOcXVxw2ED0hySc5ANDYZDF8Z0t/pffF+",
   "manifest.webmanifest": "sha384-ExqQ6ikgpfIS4Ya9N7XfFX9ecQRaJ7cb7itqCfPWzAiVahtYv5+8wMLYXS0CrPJZ",
-  "td_web.json": "sha384-SpDF2XpwOHMm05bgjzqlHLAUjxiLjtyn5NhO8BaFAgummH/5AF3eScC8vd3WoaqE",
-  "td_web.tox": "sha384-8Yx7feJrAd6HMv9h5ddAuUsJ+8ueNKb9CCTi80eLtxVFeDj33bgRCHRN/DzWA1JA"
+  "td_web.json": "sha384-fw7/+kfycAIZ5w4WpXJ3eLnI3Ecw07ba0mxT5aYixFjCQ7eOzwOuvlnvuG24x7VJ",
+  "td_web.tox": "sha384-OfjUh0vFJCV3S4ROkWxM1zf2EBx+dg3I4KRrhNXiw+Qp2838ekFCMVNrOgtn26aV"
 } // {"./": "sha384-…", "assets/index-….js": "sha384-…", …}, by their address from sw.js
-const BUILD = "04205edc21fb"
+const BUILD = "1b2bd7fe0741"
 
 const WAIT_MS = 3000
 
